@@ -1,0 +1,197 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* Mozambican Cosmetics Brand Colors - Earthy & Premium */
+  --background: #FAF7F2;
+  --foreground: #2C1810;
+  --card: #FFFFFF;
+  --card-foreground: #2C1810;
+  --popover: #FFFFFF;
+  --popover-foreground: #2C1810;
+  
+  /* Primary: Warm Terracotta */
+  --primary: #C97D60;
+  --primary-foreground: #FFFFFF;
+  
+  /* Secondary: Warm Sand */
+  --secondary: #E8DCC4;
+  --secondary-foreground: #2C1810;
+  
+  /* Muted tones */
+  --muted: #F5EFE6;
+  --muted-foreground: #6B5D52;
+  
+  /* Accent: Sage Green */
+  --accent: #88A47C;
+  --accent-foreground: #FFFFFF;
+  
+  --destructive: #D64545;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(44, 24, 16, 0.1);
+  --input: transparent;
+  --input-background: #FFFFFF;
+  --switch-background: #D4C4B0;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #C97D60;
+  
+  --chart-1: #C97D60;
+  --chart-2: #88A47C;
+  --chart-3: #E8DCC4;
+  --chart-4: #B89968;
+  --chart-5: #A67B5B;
+  
+  --radius: 0.75rem;
+  
+  --sidebar: #FAF7F2;
+  --sidebar-foreground: #2C1810;
+  --sidebar-primary: #C97D60;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F5EFE6;
+  --sidebar-accent-foreground: #2C1810;
+  --sidebar-border: rgba(44, 24, 16, 0.1);
+  --sidebar-ring: #C97D60;
+}
+
+.dark {
+  --background: #1A120E;
+  --foreground: #FAF7F2;
+  --card: #2C1810;
+  --card-foreground: #FAF7F2;
+  --popover: #2C1810;
+  --popover-foreground: #FAF7F2;
+  --primary: #D9907A;
+  --primary-foreground: #FFFFFF;
+  --secondary: #3D2F24;
+  --secondary-foreground: #FAF7F2;
+  --muted: #3D2F24;
+  --muted-foreground: #B8A89D;
+  --accent: #9AB58E;
+  --accent-foreground: #FFFFFF;
+  --destructive: #E05555;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(250, 247, 242, 0.15);
+  --input: rgba(250, 247, 242, 0.15);
+  --ring: #D9907A;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  
+  --chart-1: #D9907A;
+  --chart-2: #9AB58E;
+  --chart-3: #3D2F24;
+  --chart-4: #C8A870;
+  --chart-5: #B88B6D;
+  
+  --sidebar: #1A120E;
+  --sidebar-foreground: #FAF7F2;
+  --sidebar-primary: #D9907A;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #3D2F24;
+  --sidebar-accent-foreground: #FAF7F2;
+  --sidebar-border: rgba(250, 247, 242, 0.15);
+  --sidebar-ring: #D9907A;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
