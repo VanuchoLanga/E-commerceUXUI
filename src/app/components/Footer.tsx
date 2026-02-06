@@ -160,10 +160,10 @@ export function Footer() {
         <div className="border-t border-border pt-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
             <p>
-              © 2026 Mamã África. Todos os direitos reservados.
+              © Silvano Langa. Todos os direitos reservados.
             </p>
             <p className="flex items-center gap-1">
-              Feito com <Heart className="w-4 h-4 fill-primary text-primary" /> em Moçambique
+              Feito com <Heart className="w-4 h-4 fill-primary text-primary" /> 
             </p>
           </div>
         </div>
