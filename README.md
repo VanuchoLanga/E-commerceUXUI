@@ -1,4 +1,5 @@
 # E-commerce Project — UX, Web Development & Digital Strategy
+![Project Preview](assets/preview.png)
 
 ## Overview
 
