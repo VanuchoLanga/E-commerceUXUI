@@ -13,7 +13,7 @@ export function Header({ onNavigate, cartItemCount, currentPage }: HeaderProps) 
       {/* Top Banner */}
       <div className="bg-primary text-primary-foreground text-center py-2 px-4">
         <p className="text-sm">
-          🎉 Promoção de Lançamento: 20% OFF em produtos selecionados
+          Promoção de Lançamento: 20% OFF em produtos selecionados
         </p>
       </div>
 

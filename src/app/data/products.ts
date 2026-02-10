@@ -32,15 +32,15 @@ export interface Review {
 export const products: Product[] = [
   {
     id: '1',
-    name: 'Iluminador Natural de Baobá',
+    name: 'Adesivo KINOKI',
     tagline: 'Revele o brilho da sua pele Africana',
-    price: 1250,
-    originalPrice: 1650,
-    description: 'Sérum iluminador enriquecido com óleo de baobá puro, especialmente formulado para realçar o brilho natural da pele Moçambicana.',
+    price: 650,
+    originalPrice: 800,
+    description: 'O melhor adesivo para quem quer praticidade do seu bem estar.',
     benefits: [
-      'Ilumina e uniformiza o tom da pele',
-      'Hidratação profunda por 24 horas',
-      'Reduz manchas e marcas',
+      'Remove inchaço',
+      'Remove sujidade interior',
+      'Remove calorias',
       'Testado em peles Africanas',
       'Ingredientes 100% naturais'
     ],
